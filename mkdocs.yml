@@ -101,6 +101,7 @@ nav:
           - Overview: fortify_101/solutions.md
           - Testing Tools: fortify_101/tools.md
       - Languages: fortify_101/languages.md
+      - Vulncat & Rulepacks: fortify_101/vulncat.md
       - Integrations: fortify_101/integrations.md
       - AI & Agentic AppSec: fortify_101/ai.md
   - Guides:

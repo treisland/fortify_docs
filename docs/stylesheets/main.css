@@ -80,28 +80,74 @@ body,
     line-height: 1.7;
 }
 
-/* Modern admonitions */
-.md-typeset .admonition {
+/* Modern admonitions & collapsible details */
+.md-typeset .admonition,
+.md-typeset details {
+    border: 1px solid var(--ot-border-subtle);
     border-left: 4px solid var(--ot-electric-blue);
-    border-radius: 8px;
+    border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0, 24, 137, 0.08);
-    transition: box-shadow 0.25s ease;
+    transition: box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
-.md-typeset .admonition:hover {
+.md-typeset .admonition:hover,
+.md-typeset details:hover {
     box-shadow: 0 4px 16px rgba(0, 117, 252, 0.14);
+    border-color: var(--ot-electric-blue);
 }
 
-.md-typeset .admonition.note {
+.md-typeset .admonition.note,
+.md-typeset details.note,
+.md-typeset .admonition.question,
+.md-typeset details.question,
+.md-typeset .admonition.tip,
+.md-typeset details.tip {
     border-left-color: var(--ot-electric-blue);
 }
 
-.md-typeset .admonition.warning {
+.md-typeset .admonition.question > .admonition-title,
+.md-typeset details.question > summary,
+.md-typeset .admonition.tip > .admonition-title,
+.md-typeset details.tip > summary {
+    background-color: rgba(0, 117, 252, 0.1);
+    color: var(--ot-link);
+}
+
+.md-typeset .admonition.question > .admonition-title::before,
+.md-typeset details.question > summary::before,
+.md-typeset .admonition.question > .admonition-title::after,
+.md-typeset details.question > summary::after,
+.md-typeset .admonition.tip > .admonition-title::before,
+.md-typeset details.tip > summary::before,
+.md-typeset .admonition.tip > .admonition-title::after,
+.md-typeset details.tip > summary::after {
+    background-color: var(--ot-electric-blue);
+}
+
+.md-typeset details.question > summary {
+    font-weight: 600;
+    padding-top: 0.7rem;
+    padding-bottom: 0.7rem;
+}
+
+.md-typeset .admonition.warning,
+.md-typeset details.warning {
     border-left-color: var(--ot-warning);
 }
 
-.md-typeset .admonition.success {
-    border-left-color: var(--ot-success);
+.md-typeset .admonition.success,
+.md-typeset details.success {
+    border-left-color: var(--ot-sky-accent);
+}
+
+.md-typeset .admonition.success > .admonition-title,
+.md-typeset details.success > summary {
+    background-color: rgba(0, 184, 255, 0.1);
+}
+
+.md-typeset .admonition.success > .admonition-title::before,
+.md-typeset details.success > summary::before {
+    background-color: var(--ot-sky-accent);
 }
 
 /* Code blocks */
