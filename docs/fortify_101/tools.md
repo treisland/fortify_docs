@@ -10,6 +10,7 @@ Fortify's toolset spans the full development lifecycle — platform engines for 
     [:material-robot: Security Assistant](https://www.microfocus.com/en-us/cyberres/application-security/security-assistant){.card .md}
     [:material-brain: Audit Assistant](https://www.microfocus.com/en-us/cyberres/application-security/audit-assistant){.card .md}
     [:material-creation: Aviator](https://www.opentext.com/products/fortify-aviator){.card .md}
+    [:material-robot-outline: Agentic Analyzer](https://www.opentext.com/products/agentic-application-security){.card .md}
 
 ## Platform Tools
 
@@ -19,7 +20,8 @@ Fortify's toolset spans the full development lifecycle — platform engines for 
 | WebInspect | DAST, MAST, API | Self-Hosted, Hosted | Automated dynamic testing solution providing comprehensive vulnerability detection for web apps, mobile, and APIs. |
 | Scan Central | SAST, DAST | Self-Hosted, Hosted | Scalable scan orchestration platform for AppSec teams — automates, integrates, and distributes scans across the enterprise. |
 | Audit Assistant | SAST | SaaS | Leverages past AppSec audit decisions to power ML-assisted auditing and reduce manual triage effort. |
-| Aviator | SAST | SaaS | LLM-assisted auditing and remediation — surfaces prioritized findings, explains vulnerabilities in plain language, and suggests code-level fixes. |
+| Aviator | SAST, DAST | SaaS | LLM-assisted auditing and remediation — surfaces prioritized findings, explains vulnerabilities in plain language, and suggests code-level fixes. |
+| Agentic Analyzer | SAST | Self-Hosted, SaaS | Autonomous coding-agent SAST that inspects the full source tree and PR diffs for complex vulnerabilities beyond rule-based analysis. |
 
 ## IDE Tools
 

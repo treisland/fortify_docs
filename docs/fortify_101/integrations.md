@@ -8,7 +8,7 @@
     [:simple-android: Android Studio](https://www.microfocus.com/documentation/fortify-remediation-plugin-for-intellij-and-android-studio/){.card .md}
     [:simple-eclipseide: Eclipse](https://www.microfocus.com/documentation/fortify-remediation-plugin-for-eclipse/){.card .md}
     [:simple-intellijidea: IntelliJ](https://www.microfocus.com/documentation/fortify-remediation-plugin-for-intellij-and-android-studio/){.card .md}
-    [:material-microsoft-visual-studio-code: VS Code](https://www.microfocus.com/documentation/fortify-visual-studio-code/){.card .md}
+    [:material-microsoft-visual-studio-code: VS Code (OpenText Code Security)](https://www.microfocus.com/documentation/fortify-visual-studio-code/2640/){.card .md}
     [:material-microsoft-visual-studio: Visual Studio](https://www.microfocus.com/documentation/fortify-visual-studio-code/){.card .md}
 
 **:simple-mlflow: CI/CD**
@@ -32,7 +32,7 @@
 
 !!! block ""
     [:fortify-cyberres: BugTracker Utility](https://github.com/fortify-ps/FortifyBugTrackerUtility){.card .md}
-    [:fortify-cyberres: Vulnerablity Exporter](https://github.com/fortify/FortifyVulnerabilityExporter){.card .md}
-    [:fortify-cyberres: Fortify CLI](https://github.com/fortify-ps/fcli){.card .md}
+    [:fortify-cyberres: Vulnerability Exporter](https://github.com/fortify/FortifyVulnerabilityExporter){.card .md}
+    [:fortify-cyberres: Fortify CLI (fcli)](https://github.com/fortify/fcli){.card .md}
 
 !!! tip "See the [integrations page](https://www.microfocus.com/en-us/cyberres/application-security/ecosystem#section3) for more details"
