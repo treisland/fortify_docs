@@ -36,7 +36,7 @@
 
 | IDE | Remediation / Audit | Security Assistant (Real-Time) |
 | --- | --- | --- |
-| **VS Code** | [VS Code Extension Docs](https://www.microfocus.com/documentation/fortify-visual-studio-code/){:target="_blank"} | Included in Fortify extension |
+| **VS Code** | [OpenText Code Security (26.4.0)](https://www.microfocus.com/documentation/fortify-visual-studio-code/2640/){:target="_blank"} | Unified On-Premise (SSC) & Fortify on Demand |
 | **Visual Studio** | [Visual Studio Extension Docs](https://www.microfocus.com/documentation/fortify-visual-studio-code/){:target="_blank"} | [Security Assistant Docs](https://www.microfocus.com/documentation/fortify-security-assistant-plugin-for-visual-studio/){:target="_blank"} |
 | **IntelliJ & Android Studio** | [Remediation Plugin Docs](https://www.microfocus.com/documentation/fortify-remediation-plugin-for-intellij-and-android-studio/){:target="_blank"} | [Security Assistant Docs](https://www.microfocus.com/documentation/fortify-security-assistant-plugin-for-intelliJ/){:target="_blank"} |
 | **Eclipse** | [Remediation Plugin Docs](https://www.microfocus.com/documentation/fortify-remediation-plugin-for-eclipse/){:target="_blank"} | [Security Assistant Docs](https://www.microfocus.com/documentation/fortify-security-assistant-plugin-for-eclipse/){:target="_blank"} |

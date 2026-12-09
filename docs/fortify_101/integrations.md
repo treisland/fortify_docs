@@ -8,7 +8,7 @@
     [:simple-android: Android Studio](https://www.microfocus.com/documentation/fortify-remediation-plugin-for-intellij-and-android-studio/){.card .md}
     [:simple-eclipseide: Eclipse](https://www.microfocus.com/documentation/fortify-remediation-plugin-for-eclipse/){.card .md}
     [:simple-intellijidea: IntelliJ](https://www.microfocus.com/documentation/fortify-remediation-plugin-for-intellij-and-android-studio/){.card .md}
-    [:material-microsoft-visual-studio-code: VS Code](https://www.microfocus.com/documentation/fortify-visual-studio-code/){.card .md}
+    [:material-microsoft-visual-studio-code: VS Code (OpenText Code Security)](https://www.microfocus.com/documentation/fortify-visual-studio-code/2640/){.card .md}
     [:material-microsoft-visual-studio: Visual Studio](https://www.microfocus.com/documentation/fortify-visual-studio-code/){.card .md}
 
 **:simple-mlflow: CI/CD**

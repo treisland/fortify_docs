@@ -46,6 +46,23 @@
 
     See [AI & Agentic AppSec](fortify_101/ai.md) for architecture diagrams and walkthroughs.
 
+??? question "How do I pass release or scan IDs between fcli commands?"
+
+    Use `--store <name>` on one command and reference it with `::name::` in subsequent commands—avoiding manual JSON parsing in Bash or PowerShell:
+
+    ```bash
+    fcli fod release create "MyApp:1.0.0" --auto-required-attrs --store release
+    fcli fod sast start -f package.zip --release ::release:: --store scan
+    fcli fod sast wait-for ::scan::
+    fcli fod action run check-policy --release ::release::
+    ```
+
+??? question "How do I avoid passing URLs and credentials to every fcli login?"
+
+    Set `FCLI_DEFAULT_FOD_URL`, `FCLI_DEFAULT_CLIENT_ID`, and `FCLI_DEFAULT_CLIENT_SECRET` in your environment (or CI/CD secrets). Once set, `fcli fod session login` authenticates with no extra flags.
+
+    See the [fcli & CI/CD Quickstart](guides/fcli_quickstart.md) for Bash and PowerShell examples.
+
 ## Rulepacks & Integrations
 
 ??? question "How do I update Security Content Rulepacks?"
