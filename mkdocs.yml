@@ -111,6 +111,9 @@ nav:
       - Eclipse Remediation Plugin: guides/eclipse_remediation.md
   - Resources: resources.md
   - Videos: videos.md
+  - Presentations:
+      - Overview: presentations/index.md
+      - Fortify AI & Agentic AppSec: presentations/fortify-ai.md
   - Downloads & Support: downloads.md
   - FAQ: faq.md
 

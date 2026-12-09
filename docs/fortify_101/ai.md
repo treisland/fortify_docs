@@ -53,6 +53,7 @@ Use [`fcli`](https://github.com/fortify/fcli){:target="_blank"} to connect your 
 
 ## Demos & Walkthroughs
 
+- [Interactive Presentation: Fortify AI & Agentic AppSec](../presentations/fortify-ai.md)
 - [Fortify Agentic Analyzer in Action (LinkedIn Post)](https://www.linkedin.com/posts/frans-van-buul-8030743_fortify-agentic-analyzer-in-action-agentic-activity-7494998078777708545-Xu6l){:target="_blank"}
 
 <iframe class="vid" src="https://www.youtube.com/embed/gnPzAmjkEtY" allowfullscreen></iframe>
