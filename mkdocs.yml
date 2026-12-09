@@ -7,6 +7,9 @@ extra_css:
   - stylesheets/dark.css
   - stylesheets/light.css
 
+extra_javascript:
+  - javascripts/video-carousel.js
+
 extra:
   version:
     provider: mike
@@ -16,20 +19,21 @@ theme:
   name: material
   custom_dir: overrides
   font:
-    text: 'Segoe UI'
+    text: Inter
+    code: JetBrains Mono
   logo: assets/fortify_mark_electric-blue-56px.png
   favicon: assets/fortify_mark_electric-blue-56px.png
   palette:
     - scheme: slate
-      primary: blue
-      accent: cyan
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Switch to light mode
     
     - scheme: default
-      primary: blue
-      accent: cyan
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to dark mode
@@ -79,7 +83,6 @@ markdown_extensions:
       title: Table Of Contents
 
 plugins:
-  - blog:
   - glightbox
   - macros
   - mkdocs-video
@@ -101,8 +104,12 @@ nav:
       - Integrations: fortify_101/integrations.md
       - AI & Agentic AppSec: fortify_101/ai.md
   - Guides:
-      - blog/index.md
+      - Overview: guides/index.md
+      - fcli & CI/CD Quickstart: guides/fcli_quickstart.md
+      - VS Code Extension: guides/install_vs_code_plugin.md
+      - Eclipse Remediation Plugin: guides/eclipse_remediation.md
   - Resources: resources.md
+  - Videos: videos.md
   - Downloads & Support: downloads.md
   - FAQ: faq.md
 

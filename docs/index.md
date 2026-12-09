@@ -18,5 +18,6 @@
 
 !!! block ""
     [:material-book-open-variant: Learning & Docs](resources.md){.card .md}
+    [:material-youtube: Video Library](videos.md){.card .md}
     [:material-download: Plugins & Tools](downloads.md){.card .md}
     [:material-help-circle-outline: FAQ](faq.md){.card .md}

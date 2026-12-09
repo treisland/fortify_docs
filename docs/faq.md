@@ -1,23 +1,48 @@
 # Frequently Asked Questions
 
-> Find answers to common questions regarding the Fortify platform
+> Answers to common developer and platform questions across OpenText Fortify.
 
-??? question "Where can i find the SSC API documentation"
+??? question "Where can I find the SSC API and Swagger documentation?"
 
-    **Software Security Center** provides a robust API that can be found directly within the web portal.
+    **Software Security Center (SSC)** includes interactive API documentation directly inside the web portal:
 
-    The documentation provides guidance on how to authenticate to the API and also how to use the Swagger interface to test the endpoints.
+    1. Log in to the **SSC** portal.
+    2. Click the question mark icon (:octicons-question-24:) in the upper-right corner.
+    3. A modal window will appear with two API links:
+       - **API Documentation** — Explains how to authenticate (e.g., `CIToken` / unified login tokens) and use the REST API.
+       - **API Reference** — Opens the interactive **Swagger** UI where you can inspect and test endpoints directly.
 
-    <!-- more -->
+??? question "Which Fortify versions are currently supported?"
 
-    1. Log into the SSC portal
+    OpenText supports the **last 2 major versions** of Fortify software (currently **26.x** and **25.x**).
 
+    See [Learning & Documentation](resources.md) for current release notes, user guides, and the collapsible archive of older rulepack updates.
 
-    1. In the upper right corner click the question mark icon :octicons-question-24:.
+??? question "When should I use fcli vs. sourceanalyzer vs. ScanCentral?"
 
+    - **`fcli` (Fortify CLI):** Use as your primary automation and scripting CLI for **SSC**, **Fortify on Demand (FoD)**, **ScanCentral**, and **Aviator** (`fcli aviator ssc` / `fcli aviator fod`), as well as CI/CD pipelines.
+    - **`sourceanalyzer`:** The local **Static Code Analyzer (SCA)** CLI used to translate and scan source code on a developer workstation or build agent.
+    - **ScanCentral Client:** Packages build/source artifacts and offloads translation/scanning to remote **ScanCentral SAST** sensors so your CI/CD runner isn't bottlenecked.
 
-    1. A model window will appear with links to documentation.
+??? question "What is the difference between Static Code Analyzer, Agentic Analyzer, and Remediation Aviator?"
 
-        - **API Documentation** link will explain how to authenticate and use the API.
+    - **Static Code Analyzer (SAST):** Deterministic, rule-based static analysis across 33+ languages.
+    - **Fortify Agentic Analyzer (26.4+):** AI-powered autonomous coding-agent SAST that inspects the full source tree and PR diffs to uncover complex, multi-file vulnerabilities beyond rule-based patterns.
+    - **Fortify Remediation Aviator:** AI triage and remediation engine that filters false positives, explains vulnerabilities in plain language, and generates code-level fixes.
 
-        - **API Reference will** take you to the Swagger interface were the API endpoints can be seen and tested
+    See [AI & Agentic AppSec](fortify_101/ai.md) for architecture diagrams and walkthroughs.
+
+??? question "How do I update Security Content Rulepacks?"
+
+    - **Online (CLI):** Run the `fortifyupdate` utility included with Static Code Analyzer to pull the latest rulepacks and external metadata.
+    - **Offline / Portal:** Download rulepack archives from the [Fortify Support & Rulepacks Portal](https://support.fortify.com/){:target="_blank"} and import them via `fortifyupdate -import <archive>` or the SSC Administration UI.
+
+??? question "Where do I download Fortify installers, plugins, and licenses?"
+
+    - **Licensed installers & base packages:** [OpenText Software Licenses & Downloads (SLD)](https://sld.microfocus.com/mysoftware/index){:target="_blank"} (requires active account entitlements).
+    - **Open-source CLI tools, Helm charts & CI templates:** See [Plugins, Tools & Support](downloads.md) for direct links to the `github.com/fortify` repositories.
+
+??? question "How do I export Fortify findings to SARIF, Jira, or GitHub/GitLab?"
+
+    - **SARIF / GitHub Code Scanning / GitLab:** Use [FortifyVulnerabilityExporter](https://github.com/fortify/FortifyVulnerabilityExporter){:target="_blank"} or `fcli` inside your CI/CD workflow.
+    - **Jira / Azure DevOps:** Use the [Fortify Bug Tracker Utility](https://github.com/fortify-ps/FortifyBugTrackerUtility){:target="_blank"} or native SSC bug-tracker plugins.

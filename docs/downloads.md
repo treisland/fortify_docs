@@ -1,44 +1,47 @@
 # Plugins, Tools & Support
 
-> Plugins, CLI tools, and support resources for the Fortify platform
+> Official download portals, CLI utilities, IDE/CI-CD plugins, and support channels for OpenText Fortify.
 
-## Plugins & Integrations
+## :ticket: Support & Download Portals
 
-### :simple-mlflow: CI/CD
+!!! block ""
+    [:material-download: Software Licenses & Downloads](https://sld.microfocus.com/mysoftware/index){.card .md target="_blank"}
+    [:material-lifebuoy: OpenText My Support](https://support.opentext.com){.card .md target="_blank"}
+    [:material-shield-lock-outline: Fortify Support & Rulepacks](https://support.fortify.com/){.card .md target="_blank"}
+    [:material-forum-outline: Fortify Community](https://community.opentext.com/cybersec/fortify/){.card .md target="_blank"}
 
-- [Azure DevOps](https://www.microfocus.com/documentation/fortify-azure-devops-extension/){:target="_blank"}
-- [Github](https://github.com/marketplace?type=actions&query=fortify+){:target="_blank"}
-- [Gitlab](https://gitlab.com/Fortify/gitlab-ci-templates){:target="_blank"}
-- [Bamboo](https://www.microfocus.com/documentation/fortify-plugin-for-bamboo/){:target="_blank"}
-- [Jenkins](https://www.microfocus.com/documentation/fortify-jenkins-plugin/){:target="_blank"}
-- [Jenkins - FOD](https://www.microfocus.com/documentation/fortify-on-demand-jenkins-plugin/){:target="_blank"}
-- [Fortify CLI (fcli)](https://github.com/fortify/fcli){:target="_blank"} ([Docs](https://fortify.github.io/fcli/){:target="_blank"})
+## :material-tools: CLI & DevOps Tools
 
-### :octicons-code-16: IDE
+| Tool | Purpose | Links |
+| --- | --- | --- |
+| **Fortify CLI (`fcli`)** | Unified CLI for SSC, FoD, ScanCentral, and Aviator automation | [GitHub](https://github.com/fortify/fcli){:target="_blank"} · [Docs](https://fortify.github.io/fcli/){:target="_blank"} |
+| **Fortify Tools Installer** | Automated installation of Fortify CLI tools and utilities | [GitHub](https://github.com/fortify/FortifyToolsInstaller){:target="_blank"} |
+| **Vulnerability Exporter** | Export Fortify findings to SARIF, GitHub, GitLab, and other formats | [GitHub](https://github.com/fortify/FortifyVulnerabilityExporter){:target="_blank"} |
+| **Fortify Bug Tracker Utility** | Sync vulnerabilities with Jira, Azure DevOps, and bug trackers | [GitHub](https://github.com/fortify-ps/FortifyBugTrackerUtility){:target="_blank"} |
+| **Cloud DevSecOps Templates** | IaC and pipeline templates for AWS, Azure, GCP, and OCI | [GitHub](https://github.com/fortify/CloudDevSecOpsTemplates){:target="_blank"} |
+| **Helm Charts** | Kubernetes deployment charts for SSC and ScanCentral | [GitHub](https://github.com/fortify/helm3-charts){:target="_blank"} |
+| **AI Agent Skills** | Skills for AI coding assistants (Claude Code, Copilot, Gemini CLI) | [GitHub](https://github.com/fortify/skills){:target="_blank"} |
 
-- [Eclipse - Remediation Plugin](https://www.microfocus.com/documentation/fortify-remediation-plugin-for-eclipse/){:target="_blank"}
-- [Eclipse - Security Assistant](https://www.microfocus.com/documentation/fortify-security-assistant-plugin-for-eclipse/){:target="_blank"}
-- [IntelliJ and Android Studio](https://www.microfocus.com/documentation/fortify-remediation-plugin-for-intellij-and-android-studio/){:target="_blank"}
-- [IntelliJ and Android Studio - Security Assistant](https://www.microfocus.com/documentation/fortify-security-assistant-plugin-for-intelliJ/){:target="_blank"}
-- [Visual Studio Code](https://www.microfocus.com/documentation/fortify-visual-studio-code/){:target="_blank"}
-- [Visual Studio - Security Assistant](https://www.microfocus.com/documentation/fortify-security-assistant-plugin-for-visual-studio/){:target="_blank"}
+## :simple-mlflow: CI/CD Plugins & Templates
 
-### :material-power-plug-outline: Additional Plugins
+| Platform | Integration |
+| --- | --- |
+| **GitHub Actions** | [Official GitHub Action](https://github.com/fortify/github-action){:target="_blank"} · [Marketplace](https://github.com/marketplace?type=actions&query=fortify+){:target="_blank"} |
+| **GitLab CI/CD** | [GitLab CI Templates](https://gitlab.com/Fortify/gitlab-ci-templates){:target="_blank"} |
+| **Azure DevOps** | [Azure DevOps Extension Docs](https://www.microfocus.com/documentation/fortify-azure-devops-extension/){:target="_blank"} |
+| **Jenkins** | [Jenkins Plugin](https://www.microfocus.com/documentation/fortify-jenkins-plugin/){:target="_blank"} · [Jenkins FoD Plugin](https://www.microfocus.com/documentation/fortify-on-demand-jenkins-plugin/){:target="_blank"} |
+| **Bamboo** | [Bamboo Plugin Docs](https://www.microfocus.com/documentation/fortify-plugin-for-bamboo/){:target="_blank"} |
 
-- [SSC Sonatype Nexus IQ](https://www.microfocus.com/marketplace/cybersecurity/content/sonatype-nexus-lifecycle-integration-with-ssc){:target="_blank"}
-- [SSC Debricked and Cyclone DX Parser](https://github.com/fortify/fortify-ssc-parser-debricked-cyclonedx/releases){:target="_blank"}
+## :octicons-code-16: IDE Plugins
 
-## :material-tools: Tools
+| IDE | Remediation / Audit | Security Assistant (Real-Time) |
+| --- | --- | --- |
+| **VS Code** | [VS Code Extension Docs](https://www.microfocus.com/documentation/fortify-visual-studio-code/){:target="_blank"} | Included in Fortify extension |
+| **Visual Studio** | [Visual Studio Extension Docs](https://www.microfocus.com/documentation/fortify-visual-studio-code/){:target="_blank"} | [Security Assistant Docs](https://www.microfocus.com/documentation/fortify-security-assistant-plugin-for-visual-studio/){:target="_blank"} |
+| **IntelliJ & Android Studio** | [Remediation Plugin Docs](https://www.microfocus.com/documentation/fortify-remediation-plugin-for-intellij-and-android-studio/){:target="_blank"} | [Security Assistant Docs](https://www.microfocus.com/documentation/fortify-security-assistant-plugin-for-intelliJ/){:target="_blank"} |
+| **Eclipse** | [Remediation Plugin Docs](https://www.microfocus.com/documentation/fortify-remediation-plugin-for-eclipse/){:target="_blank"} | [Security Assistant Docs](https://www.microfocus.com/documentation/fortify-security-assistant-plugin-for-eclipse/){:target="_blank"} |
 
-- [Tools Installer](https://github.com/fortify/FortifyToolsInstaller){:target="_blank"}
-- [Fortify CLI (fcli)](https://github.com/fortify/fcli){:target="_blank"} ([Docs](https://fortify.github.io/fcli/){:target="_blank"})
-- [Fortify Bug Tracker Utility](https://github.com/fortify-ps/FortifyBugTrackerUtility){:target="_blank"}
-- [Vulnerability Exporter](https://github.com/fortify/FortifyVulnerabilityExporter){:target="_blank"}
-- [Cloud DevSecOps Templates](https://github.com/fortify/CloudDevSecOpsTemplates){:target="_blank"}
-- [Helm Charts](https://github.com/fortify/helm3-charts){:target="_blank"}
+## :material-power-plug-outline: SSC Parsers & Additional Plugins
 
-## :ticket: Support
-
-- [OpenText Community](https://community.microfocus.com/cyberres/fortify/){:target="_blank"}
-- [Software Download Portal](https://www.microfocus.com/en-us/cyberres/resource-library/data-sheet?page=1&portfolio=Application%20Security){:target="_blank"}
-- [Support Portal](https://www.microfocus.com/en-us/cyberres/application-security/ecosystem){:target="_blank"}
+- [SSC Sonatype Nexus IQ Integration](https://www.microfocus.com/marketplace/cybersecurity/content/sonatype-nexus-lifecycle-integration-with-ssc){:target="_blank"}
+- [SSC Debricked and CycloneDX Parser](https://github.com/fortify/fortify-ssc-parser-debricked-cyclonedx/releases){:target="_blank"}
