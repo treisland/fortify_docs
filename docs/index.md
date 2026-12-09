@@ -12,6 +12,7 @@
     [:material-tools: Testing Tools](fortify_101/tools.md){.card .md}
     [:material-code-braces: Languages](fortify_101/languages.md){.card .md}
     [:material-puzzle-outline: Integrations](fortify_101/integrations.md){.card .md}
+    [:material-robot-outline: AI & Agentic AppSec](fortify_101/ai.md){.card .md}
 
 ## Resources
 

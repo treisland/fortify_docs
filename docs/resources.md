@@ -29,6 +29,8 @@
 - [Fortify Hosted](https://support.cyberreshelp.com/hc/en-us/categories/4418967292695-Fortify-Hosted){:target="_blank"}
 - [Software Security Center](https://www.microfocus.com/documentation/fortify-software-security-center/){:target="_blank"}
 - [Static Code Analyzer](https://www.microfocus.com/documentation/fortify-static-code/){:target="_blank"}
+- [Fortify Agentic Analyzer (26.4.0)](https://www.microfocus.com/documentation/fortify-static-code-analyzer-and-tools/2640/fortify-agentic-analyzer-ugd-26.4.0.pdf){:target="_blank"}
+- [Fortify SAST Aviator (26.4.0)](https://www.microfocus.com/documentation/fortify-static-code-analyzer-and-tools/2640/sast-aviator-ugd-26.4.0.pdf){:target="_blank"}
 - [Audit Assistant OnPremise](https://www.microfocus.com/documentation/fortify-audit-assistant-on-premise/){:target="_blank"}
 - [WebInspect](https://www.microfocus.com/documentation/fortify-webinspect/){:target="_blank"}
 - [Scan Central DAST](https://www.microfocus.com/documentation/fortify-ScanCentral-DAST/){:target="_blank"}
@@ -44,6 +46,10 @@
 
 ### :material-robot-outline: AI
 
+- [OpenText Agentic Application Security](https://www.opentext.com/products/agentic-application-security){:target="_blank"}
+- [Fortify Agentic Analyzer Demo](https://www.youtube.com/watch?v=gnPzAmjkEtY){:target="_blank"}
+- [Fortify Agentic Analyzer & Aviator Walkthrough](https://www.youtube.com/watch?v=KEJtkK_I7h4){:target="_blank"}
+- [Fortify Agentic Analyzer in Action (LinkedIn)](https://www.linkedin.com/posts/frans-van-buul-8030743_fortify-agentic-analyzer-in-action-agentic-activity-7494998078777708545-Xu6l){:target="_blank"}
 - [OpenText Aviator Introductory Demo: Secure Smarter, Not Harder](https://www.youtube.com/watch?v=Usxza1xsEr8){:target="_blank"}
 - [AI-Powered SAST in Action: Core SAST Aviator Demo from OpenText](https://www.youtube.com/watch?v=FMrqhHlHKKg){:target="_blank"}
 - [OpenText Aviator Video Playlist](https://www.youtube.com/watch?v=zMlnwWyI-nE&list=PLj5HckTzmnM4zpzPGxvSJqimLl5xCsKN_&pp=iAQB){:target="_blank"}
@@ -52,6 +58,7 @@
 
 ### :material-file-document: Data Sheets
 
+- [Fortify Agentic Analyzer Solution Overview](https://www.opentext.com/en/media/solution-overview/fortify-agentic-analyzer-slo-en.pdf){:target="_blank"}
 - [Language Coverage](https://www.microfocus.com/en-us/cyberres/application-security/fortify-languages){:target="_blank"}
 - [Data Sheets](https://www.microfocus.com/en-us/cyberres/resource-library/data-sheet?page=1&portfolio=Application%20Security){:target="_blank"}
 - [Integrations](https://www.microfocus.com/en-us/cyberres/application-security/ecosystem){:target="_blank"}

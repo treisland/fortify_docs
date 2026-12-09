@@ -32,7 +32,7 @@
 
 !!! block ""
     [:fortify-cyberres: BugTracker Utility](https://github.com/fortify-ps/FortifyBugTrackerUtility){.card .md}
-    [:fortify-cyberres: Vulnerablity Exporter](https://github.com/fortify/FortifyVulnerabilityExporter){.card .md}
-    [:fortify-cyberres: Fortify CLI](https://github.com/fortify-ps/fcli){.card .md}
+    [:fortify-cyberres: Vulnerability Exporter](https://github.com/fortify/FortifyVulnerabilityExporter){.card .md}
+    [:fortify-cyberres: Fortify CLI (fcli)](https://github.com/fortify/fcli){.card .md}
 
 !!! tip "See the [integrations page](https://www.microfocus.com/en-us/cyberres/application-security/ecosystem#section3) for more details"

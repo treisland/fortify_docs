@@ -12,7 +12,7 @@
 - [Bamboo](https://www.microfocus.com/documentation/fortify-plugin-for-bamboo/){:target="_blank"}
 - [Jenkins](https://www.microfocus.com/documentation/fortify-jenkins-plugin/){:target="_blank"}
 - [Jenkins - FOD](https://www.microfocus.com/documentation/fortify-on-demand-jenkins-plugin/){:target="_blank"}
-- [Fortify CLI](https://github.com/fortify-ps/fcli){:target="_blank"}
+- [Fortify CLI (fcli)](https://github.com/fortify/fcli){:target="_blank"} ([Docs](https://fortify.github.io/fcli/){:target="_blank"})
 
 ### :octicons-code-16: IDE
 
@@ -31,7 +31,7 @@
 ## :material-tools: Tools
 
 - [Tools Installer](https://github.com/fortify/FortifyToolsInstaller){:target="_blank"}
-- [Fortify CLI](https://github.com/fortify-ps/fcli){:target="_blank"}
+- [Fortify CLI (fcli)](https://github.com/fortify/fcli){:target="_blank"} ([Docs](https://fortify.github.io/fcli/){:target="_blank"})
 - [Fortify Bug Tracker Utility](https://github.com/fortify-ps/FortifyBugTrackerUtility){:target="_blank"}
 - [Vulnerability Exporter](https://github.com/fortify/FortifyVulnerabilityExporter){:target="_blank"}
 - [Cloud DevSecOps Templates](https://github.com/fortify/CloudDevSecOpsTemplates){:target="_blank"}
