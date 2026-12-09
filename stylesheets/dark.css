@@ -1,0 +1,70 @@
+:root {
+    --ot-dark-bg: #070B19;
+    --ot-dark-surface: #0F162B;
+    --ot-dark-card: #131C3A;
+    --ot-dark-text: #E6ECFA;
+}
+
+[data-md-color-scheme="slate"] {
+    --md-default-bg-color: var(--ot-dark-bg);
+    --md-default-fg-color: var(--ot-dark-text);
+    --md-primary-fg-color: var(--ot-electric-blue);
+    --md-primary-fg-color--light: #3391FF;
+    --md-primary-fg-color--dark: var(--ot-cobalt-blue);
+    --md-accent-fg-color: var(--ot-sky-accent);
+
+    --ot-link: #5CA9FF;
+    --ot-link-hover: var(--ot-sky-accent);
+    --ot-code-bg: rgba(0, 117, 252, 0.16);
+    --ot-code-fg: #7CC0FF;
+    --ot-border-subtle: rgba(0, 117, 252, 0.25);
+    --ot-heading-start: #FFFFFF;
+    --ot-heading-end: var(--ot-sky-accent);
+}
+
+[data-md-color-scheme="slate"] .md-main {
+    color: var(--ot-dark-text);
+}
+
+[data-md-color-scheme="slate"] .md-header {
+    background: linear-gradient(90deg, var(--ot-dark-bg) 0%, #0D1B4C 100%);
+    border-bottom: 1px solid var(--ot-border-subtle);
+}
+
+[data-md-color-scheme="slate"] .md-tabs {
+    background: #0B1126;
+    border-bottom: 1px solid var(--ot-border-subtle);
+}
+
+[data-md-color-scheme="slate"] .md-banner {
+    background: linear-gradient(90deg, var(--ot-cobalt-blue) 0%, var(--ot-electric-blue) 100%);
+    color: #FFFFFF;
+}
+
+[data-md-color-scheme="slate"] .md-banner a {
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+[data-md-color-scheme="slate"] .card {
+    background: linear-gradient(135deg, var(--ot-dark-surface) 0%, var(--ot-dark-card) 100%);
+    color: var(--ot-dark-text);
+    border: 1px solid var(--ot-border-subtle);
+}
+
+[data-md-color-scheme="slate"] .card:hover {
+    background: linear-gradient(135deg, #162042 0%, #1C2954 100%);
+    box-shadow: 0 12px 24px rgba(0, 117, 252, 0.28);
+}
+
+[data-md-color-scheme="slate"] .md-typeset pre {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .admonition {
+    background: rgba(19, 28, 58, 0.65);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .admonition.block {
+    background: transparent;
+}
